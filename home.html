@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nourish Her — Maternal Nutrition &amp; Meal Care in Hyderabad</title>
+  <meta
+    name="description"
+    content="Freshly prepared Indian nutrition meals for preconception, pregnancy, and postpartum care in Hyderabad. Dietitian-guided daily delivery."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./home.css" />
+</head>
+<body>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand-bar" aria-label="Nourish Her Home">
+        <div class="logo-badge">
+          <svg width="40" height="40" viewBox="0 0 64 64" fill="none" role="img" aria-label="Nourish Her emblem">
+            <circle cx="32" cy="32" r="28" stroke="#2F4635" stroke-width="2.2" fill="#F7F4EE" />
+            <circle cx="34" cy="18" r="5" fill="#2F4635" />
+            <path d="M24 44c0-10 4-17 11-19 5 4 7 10 7 19H24Z" fill="#2F4635" />
+            <circle cx="24" cy="29" r="3.4" fill="#8EA36E" />
+            <path d="M19 41c0-5 2.5-8 5.5-8s5.5 3 5.5 8H19Z" fill="#8EA36E" />
+            <path d="M12 46c7 4 16 4 24 0" stroke="#C5A25D" stroke-width="2" stroke-linecap="round" />
+            <path d="M46 42c6-1 10-6 10-12-6 0-11 4-12 10" fill="#8EA36E" />
+          </svg>
+        </div>
+        <div>
+          <span class="font-serif brand-title">NOURISH HER</span>
+          <span class="brand-tagline">Every Stage Deserves Nourishment</span>
+        </div>
+      </a>
+
+      <nav class="navbar" id="navbar" aria-label="Primary Navigation">
+        <div class="nav-links">
+          <a href="#journey">Journey</a>
+          <a href="#plans">Plans</a>
+          <a href="#menu">Menu</a>
+          <a href="#kitchen-story">Kitchen</a>
+          <a href="#referral">Refer &amp; Share</a>
+        </div>
+        <a
+          class="nav-cta"
+          href="https://wa.me/919876543210?text=Hi%20Nourish%20Her%2C%20I%20would%20like%20to%20know%20about%20your%20nutrition%20plans."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          WhatsApp Us
+        </a>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-controls="navbar"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="trust-badge">✓ Designed by Certified Maternal Nutritionists</span>
+          <h1 class="font-serif">Women’s Nutrition &amp; Meal Care, Reimagined.</h1>
+          <p>
+            Thoughtfully prepared Indian meals for before pregnancy, during pregnancy and after delivery—freshly
+            cooked in Hyderabad and delivered to your doorstep.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#plans">Explore Meal Plans</a>
+            <a class="btn btn-secondary" href="#calculator">Estimate My Plan</a>
+            <button class="btn btn-gold" type="button" id="share-status-btn">Share Offer to WhatsApp</button>
+          </div>
+          <div class="hero-metrics">
+            <div><strong>PRE • MAMA • POST</strong><span>Stage-wise macros</span></div>
+            <div><strong>Daily Fresh</strong><span>Zero preservatives</span></div>
+            <div><strong>Hyderabad</strong><span>Doorstep delivery</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-frame">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnHYcC5H7s75fYwrOXgrWNA8S0x9J00jTGzLtw8Xfffw&s=10"
+              data-fallback="mama"
+              alt="Expectant mother smiling gently"
+            />
+          </div>
+          <div class="floating-note">
+            <div class="thali-mini">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRNPgFQvY8Lu43g0r8b7PBjCa6iPhnSkCUSr-3yT2eX5sbKvdQxEr6CjE&s=10"
+                data-fallback="thali"
+                alt="Traditional Indian brass thali meal"
+              />
+            </div>
+            <div>
+              <strong>Made with Care, Served with Love</strong>
+              <span>Chef-crafted • Dietitian-guided • Allergy-aware</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Journey Section -->
+    <section class="section reveal" id="journey">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Interactive Stage Guide</span>
+            <h2 class="font-serif">Your Nourishment Journey</h2>
+          </div>
+          <div class="stage-tabs" role="tablist" aria-label="Nutrition stages">
+            <button class="stage-tab active" role="tab" aria-selected="true" data-stage="pre">PRE</button>
+            <button class="stage-tab" role="tab" aria-selected="false" data-stage="mama">MAMA</button>
+            <button class="stage-tab" role="tab" aria-selected="false" data-stage="post">POST</button>
+          </div>
+        </div>
+
+        <div class="stage-spotlight" id="stage-spotlight">
+          <div class="stage-media">
+            <img
+              id="stage-img"
+              src="https://www.asterhospitals.in/sites/default/files/2021-12/preconception-care-aster-hospitals-bangalore.jpg"
+              data-fallback="pre"
+              alt="Preconception care"
+            />
+          </div>
+          <div class="stage-info">
+            <span class="stage-pill" id="stage-pill">Preconception Readiness</span>
+            <h3 class="font-serif" id="stage-title">Build Micronutrient Reserves Early</h3>
+            <p id="stage-desc">
+              Balanced Indian meals rich in folate, iron, plant &amp; dairy protein and healthy fats to support
+              hormonal balance and fertility preparation.
+            </p>
+            <ul class="stage-points" id="stage-points">
+              <li>Folate, iron &amp; clean protein focus</li>
+              <li>Weekly &amp; monthly flexible schedules</li>
+              <li>Personal dietitian check-in</li>
+            </ul>
+            <div class="stage-footer">
+              <strong id="stage-price">Starting from Rs. 2499 / week</strong>
+              <a class="btn btn-primary" id="stage-cta" href="#calculator">Select PRE Plan</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar"><strong>Balanced</strong><span>Nutrition</span></div>
+          <div class="pillar"><strong>Maternal</strong><span>Wellness</span></div>
+          <div class="pillar"><strong>Energy</strong><span>&amp; Recovery</span></div>
+          <div class="pillar"><strong>Healthy</strong><span>Baby Focus</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plans Section -->
+    <section class="section section-alt reveal" id="plans">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Subscriptions &amp; Gifting</span>
+            <h2 class="font-serif">Our Nutrition Plans</h2>
+          </div>
+          <span class="section-note">Safe • Hygienic • Flexible</span>
+        </div>
+
+        <div class="plans-grid">
+          <article class="plan-card pre">
+            <div class="plan-header">PRE — Preconception</div>
+            <div class="arch-photo">
+              <img
+                src="https://www.akronchildrens.org/inside/wp-content/uploads/2026/05/GettyImages-1185840376.jpg"
+                data-fallback="pre"
+                alt="Preconception meal"
+              />
+            </div>
+            <ul>
+              <li>Folate, iron &amp; protein</li>
+              <li>Supports fertility goals</li>
+              <li>Weekly / monthly plans</li>
+            </ul>
+            <div class="plan-price">Starting from <strong>Rs. 2499</strong>/week</div>
+            <button class="btn btn-outline plan-select" type="button" data-plan="pre">Choose PRE</button>
+          </article>
+
+          <article class="plan-card mama featured">
+            <div class="plan-header">MAMA — Pregnancy</div>
+            <div class="arch-photo">
+              <img
+                src="https://images.ctfassets.net/6m9bd13t776q/4WrcYjiRCaX3ZrAU1W0EMs/9c83699c27f737bb5eba03466339cf75/healthy-pregnancy-lunches-quinoa-bowl-950x1152.jpg?q=75&w=475"
+                data-fallback="mama"
+                alt="Pregnancy meal"
+              />
+            </div>
+            <ul>
+              <li>All trimesters supported</li>
+              <li>Maternal &amp; baby growth</li>
+              <li>Low-spice, comfort-focused</li>
+            </ul>
+            <div class="plan-price">Starting from <strong>Rs. 2999</strong>/week</div>
+            <button class="btn btn-primary plan-select" type="button" data-plan="mama">Choose MAMA</button>
+          </article>
+
+          <article class="plan-card post">
+            <div class="plan-header">POST — Postpartum</div>
+            <div class="arch-photo">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBkuk9ngQs_O_NJ0EFU2YdjU1-KGOHRim-iPWtW5Xy68QoJ7jnO8ebv1yo&s=10"
+                data-fallback="post"
+                alt="Postpartum recovery meal"
+              />
+            </div>
+            <ul>
+              <li>Lactation support foods</li>
+              <li>Normal / C-section care</li>
+              <li>Gentle digestion &amp; recovery</li>
+            </ul>
+            <div class="plan-price">Starting from <strong>Rs. 3499</strong>/week</div>
+            <button class="btn btn-outline plan-select" type="button" data-plan="post">Choose POST</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section with Filter + Flip Ingredient Stories -->
+    <section class="section reveal" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Fresh Kitchen Rotation</span>
+            <h2 class="font-serif">Delicious &amp; Balanced Menu</h2>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter menu by nutrition tag">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="Light">Light</button>
+            <button class="filter-btn" type="button" data-filter="Fiber">Fiber</button>
+            <button class="filter-btn" type="button" data-filter="Protein">Protein</button>
+            <button class="filter-btn" type="button" data-filter="Folate">Folate</button>
+            <button class="filter-btn" type="button" data-filter="Iron">Iron</button>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+          <div class="menu-card" tabindex="0" data-tag="Light" data-note="Gentle on digestion, ideal for nausea &amp; evenings.">
+            <div class="menu-card-inner">
+              <div class="menu-face menu-front">
+                <div class="menu-thumb">
+                  <img
+                    src="https://img.magnific.com/free-photo/indian-dhal-spicy-curry-bowl-spices-herbs-rustic-black-wooden-table_2829-18712.jpg?semt=ais_hybrid&w=740&q=80"
+                    data-fallback="khichdi"
+                    alt="Moong Dal Khichdi"
+                  />
+                </div>
+                <div class="menu-name">Moong Dal Khichdi</div>
+                <span class="menu-tag">Light</span>
+              </div>
+              <div class="menu-face menu-back">
+                <strong>Why Moms Love It</strong>
+                <p>Soft moong lentils + A2 ghee for warmth, easy digestion and steady carbs.</p>
+                <span class="menu-tag">Tap for toast</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card" tabindex="0" data-tag="Fiber" data-note="Warm semolina &amp; seasonal veggies for steady energy.">
+            <div class="menu-card-inner">
+              <div class="menu-face menu-front">
+                <div class="menu-thumb">
+                  <img
+                    src="https://thumbs.dreamstime.com/b/indian-upma-special-south-food-made-semolina-vegetables-32757296.jpg"
+                    data-fallback="upma"
+                    alt="Vegetable Upma"
+                  />
+                </div>
+                <div class="menu-name">Vegetable Upma</div>
+                <span class="menu-tag">Fiber</span>
+              </div>
+              <div class="menu-face menu-back">
+                <strong>Why Moms Love It</strong>
+                <p>Carrots, beans &amp; curry leaves help prevent constipation during pregnancy.</p>
+                <span class="menu-tag">Tap for toast</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card" tabindex="0" data-tag="Protein" data-note="Soft paneer-stuffed flatbread for satiety &amp; strength.">
+            <div class="menu-card-inner">
+              <div class="menu-face menu-front">
+                <div class="menu-thumb">
+                  <img
+                    src="https://thumbs.dreamstime.com/b/paneer-ka-paratha-delicious-indian-flatbread-stuffed-spiced-served-hot-chutney-curd-pickle-soft-flavorful-352636165.jpg"
+                    data-fallback="paratha"
+                    alt="Paneer Paratha"
+                  />
+                </div>
+                <div class="menu-name">Paneer Paratha</div>
+                <span class="menu-tag">Protein</span>
+              </div>
+              <div class="menu-face menu-back">
+                <strong>Why Moms Love It</strong>
+                <p>Calcium &amp; complete protein in a soft, low-oil flatbread for strength.</p>
+                <span class="menu-tag">Tap for toast</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card" tabindex="0" data-tag="Folate" data-note="Crisp sprouted legumes for cellular &amp; maternal support.">
+            <div class="menu-card-inner">
+              <div class="menu-face menu-front">
+                <div class="menu-thumb">
+                  <img
+                    src="https://www.funfoodfrolic.com/wp-content/uploads/2020/09/Sprout-Salad-1.jpg"
+                    data-fallback="salad"
+                    alt="Sprouted Salad"
+                  />
+                </div>
+                <div class="menu-name">Sprouted Salad</div>
+                <span class="menu-tag">Folate</span>
+              </div>
+              <div class="menu-face menu-back">
+                <strong>Why Moms Love It</strong>
+                <p>Natural folate &amp; micronutrients tossed with lemon—great for PRE &amp; MAMA.</p>
+                <span class="menu-tag">Tap for toast</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card" tabindex="0" data-tag="Iron" data-note="Millet-based dosa crafted for iron-rich daily meals.">
+            <div class="menu-card-inner">
+              <div class="menu-face menu-front">
+                <div class="menu-thumb">
+                  <img
+                    src="https://rakskitchen.net/wp-content/uploads/2023/10/ragi-dosa-batter-ft.jpg"
+                    data-fallback="dosa"
+                    alt="Ragi Dosa"
+                  />
+                </div>
+                <div class="menu-name">Ragi Dosa</div>
+                <span class="menu-tag">Iron</span>
+              </div>
+              <div class="menu-face menu-back">
+                <strong>Why Moms Love It</strong>
+                <p>Finger millet supports hemoglobin and bone density with zero refined maida.</p>
+                <span class="menu-tag">Tap for toast</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="menu-hint">Tip: Hover or tap a dish card to flip its ingredient story.</p>
+      </div>
+    </section>
+
+    <!-- Kitchen Hygiene Timeline & Reels Wall -->
+    <section class="section section-alt reveal" id="kitchen-story">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Behind The Scenes</span>
+            <h2 class="font-serif">How Your Thali Is Born Every Morning</h2>
+          </div>
+          <span class="section-note">Hyderabad Cloud Kitchen</span>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="timeline-card">
+            <span class="time-badge">4:00 AM</span>
+            <h3>Fresh Sourcing</h3>
+            <p>Produce, lentils, and dairy checked for freshness before prep begins.</p>
+          </div>
+          <div class="timeline-card">
+            <span class="time-badge">5:30 AM</span>
+            <h3>Gentle Cooking</h3>
+            <p>Steam &amp; low-spice Indian prep tailored to trimester and allergy notes.</p>
+          </div>
+          <div class="timeline-card">
+            <span class="time-badge">7:00 AM</span>
+            <h3>Safe Dispatch</h3>
+            <p>Sealed, labeled thermal packs routed across Hyderabad zones.</p>
+          </div>
+        </div>
+
+        <div class="reels-grid">
+          <a class="reel-card" href="https://instagram.com/nourishher.hyd" target="_blank" rel="noopener noreferrer">
+            <span class="reel-tag">Reel #1 • Prep</span>
+            <strong>60-sec Moong Dal Khichdi</strong>
+            <span>Watch on @nourishher.hyd →</span>
+          </a>
+          <a class="reel-card" href="https://instagram.com/nourishher.hyd" target="_blank" rel="noopener noreferrer">
+            <span class="reel-tag">Reel #2 • Lactation</span>
+            <strong>Postpartum Laddoo &amp; Soup</strong>
+            <span>Watch on @nourishher.hyd →</span>
+          </a>
+          <a class="reel-card" href="https://instagram.com/nourishher.hyd" target="_blank" rel="noopener noreferrer">
+            <span class="reel-tag">Reel #3 • Hygiene</span>
+            <strong>Inside Our Steel Packing</strong>
+            <span>Watch on @nourishher.hyd →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works + Custom Plan & Gift Builder -->
+    <section class="section reveal" id="calculator">
+      <div class="container bottom-grid">
+        <div class="steps-card">
+          <span class="eyebrow">Simple Onboarding</span>
+          <h2 class="font-serif">How It Works</h2>
+          <ol class="steps-list">
+            <li><strong>1. Consult</strong> — Online or in-person nutrition check</li>
+            <li><strong>2. Choose Plan &amp; Meals</strong> — Allergy &amp; spice preferences</li>
+            <li><strong>3. Doorstep Delivery</strong> — Freshly packed in Hyderabad</li>
+          </ol>
+
+          <div class="checker-box">
+            <label for="area-check">Check Hyderabad Delivery Zone</label>
+            <div class="checker-row">
+              <input type="text" id="area-check" placeholder="Type Banjara Hills, Gachibowli, Kondapur..." />
+              <button class="btn btn-outline" type="button" id="area-check-btn">Check</button>
+            </div>
+            <p class="checker-result" id="area-result">Morning slot: 7:30 AM – 9:30 AM across core Hyderabad.</p>
+          </div>
+        </div>
+
+        <form class="calc-card" id="plan-calc-form">
+          <div class="calc-top">
+            <div>
+              <span class="eyebrow">Custom Builder</span>
+              <h2 class="font-serif">Build Your WhatsApp Enquiry</h2>
+            </div>
+            <label class="gift-toggle">
+              <input type="checkbox" id="gift-mode" />
+              <span>Gift a New Mom 🎁</span>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label for="calc-stage">Stage</label>
+            <select id="calc-stage">
+              <option value="pre">PRE — Preconception (₹2,499/wk)</option>
+              <option value="mama" selected>MAMA — Pregnancy (₹2,999/wk)</option>
+              <option value="post">POST — Postpartum (₹3,499/wk)</option>
+            </select>
+          </div>
+
+          <div class="form-row" id="sub-focus-row">
+            <label for="calc-focus">Trimester / Recovery Focus</label>
+            <select id="calc-focus">
+              <option value="Trimester 1 (Gentle & Folate)">Trimester 1 (Gentle &amp; Folate)</option>
+              <option value="Trimester 2 (Iron & Growth)" selected>Trimester 2 (Iron &amp; Growth)</option>
+              <option value="Trimester 3 (Fiber & Light)">Trimester 3 (Fiber &amp; Light)</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="calc-weeks">Duration</label>
+            <select id="calc-weeks">
+              <option value="1">1-Day Tasting / Trial (₹299)</option>
+              <option value="1w">1 Week</option>
+              <option value="4w" selected>4 Weeks (Popular)</option>
+            </select>
+          </div>
+
+          <div class="chips-row" aria-label="Dietary & allergy preferences">
+            <label class="chip"><input type="checkbox" value="Low Oil" checked /> Low Oil</label>
+            <label class="chip"><input type="checkbox" value="No Onion/Garlic" /> No Onion/Garlic</label>
+            <label class="chip"><input type="checkbox" value="Nut-Free" /> Nut-Free</label>
+            <label class="chip"><input type="checkbox" value="Jain" /> Jain</label>
+          </div>
+
+          <div class="form-row">
+            <label for="calc-area">Area in Hyderabad</label>
+            <input type="text" id="calc-area" placeholder="e.g., Gachibowli / Jubilee Hills" />
+          </div>
+
+          <div class="calc-summary">
+            <span>Estimated Total</span>
+            <strong id="calc-total">₹11,996</strong>
+          </div>
+
+          <button class="btn btn-gold" type="submit">Send Custom Enquiry on WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Mom Referral Pass Generator -->
+    <section class="section section-alt reveal" id="referral">
+      <div class="container referral-box">
+        <div>
+          <span class="eyebrow">Word-Of-Mouth Publicity</span>
+          <h2 class="font-serif">Mom-to-Mom Referral Pass</h2>
+          <p>Generate a shareable ₹500-off pass code for friends, family, or WhatsApp mom groups.</p>
+        </div>
+        <div class="referral-controls">
+          <input type="text" id="ref-name" placeholder="Your name (e.g., Ananya)" />
+          <button class="btn btn-primary" type="button" id="ref-generate">Generate Pass</button>
+          <button class="btn btn-gold" type="button" id="ref-share" disabled>Share Pass</button>
+        </div>
+        <div class="referral-output" id="ref-output" hidden>
+          Code: <strong id="ref-code">NOURISH-HYD500</strong> — Ready to share!
+        </div>
+      </div>
+    </section>
+
+    <!-- Myth-Buster FAQ -->
+    <section class="section reveal" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Nutritionist Notes</span>
+            <h2 class="font-serif">Quick Myth-Busters</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Is A2 ghee safe during pregnancy and postpartum?</summary>
+            <p>In dietitian-guided portions, warm ghee supports fat-soluble vitamin absorption and comfort.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can meals be adjusted for gestational diabetes or allergies?</summary>
+            <p>Yes—share your doctor’s notes during consultation so spices, grains, and portions are tuned.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do you offer a trial before committing to a monthly plan?</summary>
+            <p>Yes, start with a 1-Day Tasting Box (₹299) to check taste, spice level, and delivery timing.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials & Final CTA -->
+    <section class="section section-alt reveal" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Community Proof</span>
+            <h2 class="font-serif">Loved by Hyderabad Moms</h2>
+          </div>
+        </div>
+
+        <div class="testimonials-row">
+          <blockquote class="review-card">
+            <p>“Their postpartum meals felt just like home—warm, gentle and gave me energy during recovery.”</p>
+            <cite>— Priya R., Banjara Hills</cite>
+          </blockquote>
+          <blockquote class="review-card">
+            <p>“Every meal during my second trimester was fresh, low-spice and actually tasty. Huge relief!”</p>
+            <cite>— Sneha K., Gachibowli</cite>
+          </blockquote>
+        </div>
+
+        <div class="cta-card">
+          <p class="font-script cta-script">Your Nourishment Journey Starts Here</p>
+          <p class="cta-meta">Freshly cooked in Hyderabad • Direct WhatsApp support</p>
+          <div class="cta-actions">
+            <a
+              class="btn btn-gold"
+              href="https://wa.me/919876543210?text=Hi%20Nourish%20Her%2C%20I%20would%20like%20to%20know%20about%20your%20nutrition%20plans."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp Us Today
+            </a>
+          </div>
+          <div class="contact-links">
+            <a href="tel:+919876543210">+91 98765 43210</a>
+            <span>•</span>
+            <a href="https://instagram.com/nourishher.hyd" target="_blank" rel="noopener noreferrer">@nourishher.hyd</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>© <span id="year">2026</span> Nourish Her • Hyderabad</span>
+      <span>Every Stage Deserves Nourishment</span>
+    </div>
+  </footer>
+
+  <!-- Toast for Notifications -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./home.js" defer></script>
+</body>
+</html>
